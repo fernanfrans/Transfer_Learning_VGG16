@@ -1,0 +1,25 @@
+nohup: ignoring input
+Model saved as 'vgg2_pretrained_cifar10.h5'
+Starting training...
+Epoch [1/10], Loss: 0.6815, Accuracy: 0.0002
+Test Loss: 0.5208, Test Accuracy: 0.8206
+Epoch [2/10], Loss: 0.6510, Accuracy: 0.0002
+Test Loss: 0.4967, Test Accuracy: 0.8313
+Epoch [3/10], Loss: 0.6508, Accuracy: 0.0002
+Test Loss: 0.4895, Test Accuracy: 0.8342
+Epoch [4/10], Loss: 0.6583, Accuracy: 0.0002
+Test Loss: 0.4996, Test Accuracy: 0.8319
+Epoch [5/10], Loss: 0.6590, Accuracy: 0.0003
+Test Loss: 0.5346, Test Accuracy: 0.8237
+Epoch [6/10], Loss: 0.6664, Accuracy: 0.0002
+Test Loss: 0.5028, Test Accuracy: 0.8303
+Epoch [7/10], Loss: 0.6621, Accuracy: 0.0003
+Test Loss: 0.4998, Test Accuracy: 0.8330
+Epoch [8/10], Loss: 0.6675, Accuracy: 0.0003
+Test Loss: 0.4895, Test Accuracy: 0.8365
+Epoch [9/10], Loss: 0.6668, Accuracy: 0.0002
+Test Loss: 0.4918, Test Accuracy: 0.8339
+Epoch [10/10], Loss: 0.6572, Accuracy: 0.0003
+Test Loss: 0.5111, Test Accuracy: 0.8314
+Training completed in 3246.20 seconds
+Training finished successfully!
